@@ -50,6 +50,7 @@ Built-in keyword is **"Jarvis"**. For the exact phrase "Hey Jarvis", train it in
 | File | Role |
 |---|---|
 | `WakeService.kt` | Foreground service, Porcupine, speech in/out, overlay |
+Build Jarvis APK
 | `Agent.kt` | Gemini tool loop + tool declarations + system prompt |
 | `JarvisAccessibilityService.kt` | Read UI tree, click, type, scroll, gestures, screenshot |
 | `GeminiClient.kt` | REST + function calling |
